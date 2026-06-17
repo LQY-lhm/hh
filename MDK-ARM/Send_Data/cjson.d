@@ -1,0 +1,10 @@
+send_data\cjson.o: ..\cJSON\cJSON.c
+send_data\cjson.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+send_data\cjson.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
+send_data\cjson.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\math.h
+send_data\cjson.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
+send_data\cjson.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\limits.h
+send_data\cjson.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\ctype.h
+send_data\cjson.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\float.h
+send_data\cjson.o: ..\cJSON\cJSON.h
+send_data\cjson.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
